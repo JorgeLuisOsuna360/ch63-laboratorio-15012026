@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.postal-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.postal-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 3px solid #f0f0f0;
+    text-align: center;
+}
+
+.postal-titulo {
+    font-family: 'Arial', sans-serif;
+    color: #667eea;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.postal-mensaje {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-left: 4px solid #667eea;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.postal-firma {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 22px;
+    color: #764ba2;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.boton-motivacion {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+.boton-motivacion:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.6);
+}
+
+.boton-motivacion:active {
+    transform: translateY(-1px);
+}
+
+.imagen-motivacional {
+    margin-top: 30px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.imagen-motivacional img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .postal-card {
+        padding: 25px;
+    }
+    
+    .postal-titulo {
+        font-size: 24px;
+    }
+    
+    .postal-mensaje {
+        font-size: 16px;
+    }
+    
+    .boton-motivacion {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+}
